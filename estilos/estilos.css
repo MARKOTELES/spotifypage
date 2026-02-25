@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    
+    background-color: black;
+    line-height: 180%; /* Altura de línea para mejor legibilidad 180% */
+    /* Flexbox para organizar header, nav, main y footer en columna */
+    display: flex;
+    
+}
+
+header {
+    position: relative;
+    width: 100%;   
+    height: 60px; /*este alto lo cambiamos luego de probar*/ 
+     
+    background-color: black;
+    border-bottom: 1px solid red;
+    
+}
+
+nav {
+    
+    text-align: center;
+    width: 100%;
+    height: 50px;
+    vertical-align: middle; /* Alinea verticalmente el logo con el texto */
+}
+
+.cajita1{
+    position: absolute;
+    
+    flex-direction: column;
+}
+
+.cajita2{
+    position: absolute;
+    top: 10;
+    right: 50%;
+}
+
+.cajita3{
+    position: absolute;
+    top: 10;
+    right: 0;
+    width: 730px;
+    display: flex;
+}
+
+.cajita31 {
+    
+   position: absolute;
+   top: 10;
+   vertical-align: middle;
+   text-align: center;
+   
+   
+   
+}
+.cajita32 {
+   
+   position: absolute;
+   top: 10;
+   right: 0;
+   padding-right: 10px;
+   
+}
+
+.logoSpotify {
+    height: 45px;
+    vertical-align: middle; /* Alinea verticalmente el logo con el texto */
+    
+ 
+}
+
+.logoHome {
+    height: 45px;
+    vertical-align: middle; /* Alinea verticalmente el logo con el texto */
+    background-color: gray;
+}
+
+#mensaje {
+    vertical-align: middle; /* Alinea verticalmente el logo con el texto */
+    width : 250px;
+    border-radius: 30px;
+    text-align: center;
+    
+    
+}
+
+#botonInicio {
+    border-radius: 30px;
+    width : 150px;
+    height: 50px;
+    padding-right: 20px;
+    
+}
+
+header nav a {
+    vertical-align: middle; 
+    text-decoration: none;
+    font-size: 18px;
+    color: grey;
+    transition: color 0.3s ease;
+    padding: 5px;
+
+}
+
+header nav a:hover {
+    color: white;
+}
+.logoHome:hover {
+    transform: scale(1.25);
+}
+
+#botonInicio:hover {
+    transform: scale(1.15);
+}
+
+
+
+
