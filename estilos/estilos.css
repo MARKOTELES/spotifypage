@@ -11,7 +11,6 @@ body {
     background-color: black;
     line-height: 180%; /* Altura de línea para mejor legibilidad 180% */
     /* Flexbox para organizar header, nav, main y footer en columna */
-    display: flex;
     
 }
 
@@ -21,7 +20,6 @@ header {
     height: 60px; /*este alto lo cambiamos luego de probar*/ 
      
     background-color: black;
-    border-bottom: 1px solid red;
     
 }
 
@@ -43,6 +41,7 @@ nav {
     position: absolute;
     top: 10;
     right: 50%;
+    vertical-align: middle;
 }
 
 .cajita3{
@@ -51,13 +50,15 @@ nav {
     right: 0;
     width: 730px;
     display: flex;
+    
+    
 }
 
 .cajita31 {
     
    position: absolute;
    top: 10;
-   vertical-align: middle;
+   
    text-align: center;
    
    
@@ -69,7 +70,7 @@ nav {
    top: 10;
    right: 0;
    padding-right: 10px;
-   
+   vertical-align: middle;
 }
 
 .logoSpotify {
@@ -98,17 +99,21 @@ nav {
     border-radius: 30px;
     width : 150px;
     height: 50px;
-    padding-right: 20px;
+    padding-right: 0px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
     
 }
 
-header nav a {
-    vertical-align: middle; 
+a {
+    
     text-decoration: none;
     font-size: 18px;
     color: grey;
     transition: color 0.3s ease;
     padding: 5px;
+    
 
 }
 
@@ -123,6 +128,108 @@ header nav a:hover {
     transform: scale(1.15);
 }
 
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+    
+.cajaIzquierda{
+    width: 20%;
+    height: 980px;
+    background-color: #171718;
+    margin-left: 5px;
+    margin-right: 5px;
+    border-radius: 5px;
+    
+}
 
+.cajaDerecha{
+    width: 78%;
+    height: 980px;
+    margin-left: 5px;
+    margin-right: 5px;
+    background-color: #171718;
+    border-radius: 5px;
+}
+
+#primeraLineaI{
+    display: flex;
+    justify-content: space-between
+    
+    
+}
+
+#tuBiblioteca{
+    padding: 5px;
+    margin: 30px 20px;
+    font-size: 20px;
+    vertical-align: middle;
+    color: whitesmoke;
+}
+
+#crear{
+    padding: 5px;
+    margin: 30px 20px;
+    height: min-content;
+    border-radius: 5px;
+    font-size: 17px;
+    background-color: #3f3b38;
+    color: whitesmoke;
+}
+
+#segundaLineaI{
+    display: flex;
+    flex-direction: column;
+    height: 25%;
+    padding: 10px;
+    margin: 10px;
+    background-color: #36383b;
+    gap: 10px;
+    border-radius: 5px;
+    color: whitesmoke;
+}  
+
+#segundaLineaI h3{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+#segundaLineaI p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 12px;
+} 
+#tLbuttom{
+    display: flex;
+    justify-content: flex-start;
+}
+#tLbuttom button{
+
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width : 150px;
+    height: 50px;
+    border-radius: 30px;
+}
+
+.h3I{
+    
+    margin-bottom: 100px;
+    height: 500px;
+    
+}
+
+.pI{
+    margin: 100px;
+    padding: 100px;
+    
+}
+
+#terceraLineaI{
+    height: 500px;
+    padding: 500px;
+}
 
 
